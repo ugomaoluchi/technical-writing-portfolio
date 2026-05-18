@@ -1,4 +1,4 @@
-Hi, I'm Ugoma — an aspiring technical writer based in Abuja, Nigeria.
+Hi, I'm Ugoma, an aspiring technical writer based in Abuja, Nigeria.
 
 What this repository contains
 - Writing exercises from my Stage 1 foundation training
